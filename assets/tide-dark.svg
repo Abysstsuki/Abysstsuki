@@ -519,6 +519,7 @@
 <rect x="833.5" y="79.5" width="13" height="13" rx="3.4" class="d89" fill="#26498a"/>
 <rect x="833.5" y="95.5" width="13" height="13" rx="3.4" fill="#1b283d"/>
 <rect x="833.5" y="111.5" width="13" height="13" rx="3.4" fill="#1b283d"/>
+<rect x="833.5" y="127.5" width="13" height="13" rx="3.4" fill="#1b283d"/>
 <g class="swimmer" transform="translate(-25 0)" style="animation-delay:-3.5200s">
 <rect x="-4.45" y="-4.45" width="8.9" height="8.9" rx="4.5" fill="#294a84"/>
 </g>
